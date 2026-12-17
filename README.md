@@ -6,9 +6,9 @@ A local-first Chrome extension for OCR-assisted and pixel-based browser automati
 
 ## Install in Chrome
 
-1. Download this repository (Code → Download ZIP) and extract it, or clone it.
+1. Download [huba-ocr-codex-1.0.21.zip](https://github.com/sirselimpusat/huba-ocr-codex/raw/refs/heads/main/huba-ocr-codex-1.0.21.zip) and extract it.
 2. Open `chrome://extensions` and enable Developer mode.
-3. Choose Load unpacked and select the **extension** folder containing manifest.json.
+3. Choose Load unpacked and select the extracted folder containing **manifest.json**.
 4. For incognito use, enable Allow in incognito in the extension's Details page.
 5. Open https://web.telegram.org and the game, then click the extension icon.
 
@@ -32,6 +32,8 @@ Logging is **off by default**. Enable **Yerel log tut** to keep up to 20,000 eve
 No diagnostic data is uploaded. No localhost helper is used. Logs contain timing, selected coordinates, classifications, periods and command outcomes, but no screenshots, raw OCR text, chats or credentials. See [PRIVACY.md](PRIVACY.md).
 
 ## Reuse and contribute
+
+The complete editable source, vendor files, tests and packaging script are in [huba-ocr-codex-source-1.0.21.zip](https://github.com/sirselimpusat/huba-ocr-codex/raw/refs/heads/main/huba-ocr-codex-source-1.0.21.zip). Extract this archive first; the paths below refer to its contents. You may fork this repository and expand the source archive into your fork to develop new adapters.
 
 The adapter is a working example, not a recorder that automatically understands every website. Other workflows require their own geometry, recognition and action rules.
 
